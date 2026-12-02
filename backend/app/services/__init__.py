@@ -8,6 +8,8 @@ from app.services.risk_entry import RiskEntryService
 from app.services.replacement import ReplacementService
 from app.services.rule_set import RuleSetService
 from app.services.template import TemplateService
+from app.services.template_credential import TemplateCredentialService
+from app.services.template_version import TemplateVersionService
 from app.services.compare import CompareService
 from app.services.approval import ApprovalService
 from app.services.stamp import StampService
@@ -28,6 +30,8 @@ SERVICES: dict[str, BaseModuleService] = {
     "replacement": ReplacementService(),
     "rule_set": RuleSetService(),
     "template": TemplateService(),
+    "template_credential": TemplateCredentialService(),
+    "template_version": TemplateVersionService(),
     "compare": CompareService(),
     "approval": ApprovalService(),
     "stamp": StampService(),
